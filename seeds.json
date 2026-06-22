@@ -1,0 +1,26 @@
+[
+    {
+        "t": "Home Page",
+        "url": "https://www.example.com/"
+    },
+    {
+        "t": "Landing Page",
+        "url": "https://www.example.com/products/"
+    },
+    {
+        "t": "Article Page",
+        "url": "https://www.example.com/blog/an-example-article/"
+    },
+    {
+        "t": "Listing Page",
+        "url": "https://www.example.com/news/"
+    },
+    {
+        "t": "Search Page",
+        "url": "https://www.example.com/search/"
+    },
+    {
+        "t": "Contact Page",
+        "url": "https://www.example.com/contact/"
+    }
+]

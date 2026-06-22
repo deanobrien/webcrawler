@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+
+# Crawl output (may contain real URLs from your own site)
+runs/
+
+# Probe / scratch logs
+*.log
+
+# IDE
+.vs/
+*.user
